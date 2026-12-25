@@ -28,7 +28,7 @@ export const DEFAULT_PARAMS: Params = {
   maxSellRatioBps: 5000, maxRunupBps: 26000, minRunupBps: 10500,
   maxDevBuy: 3_000_000_000,
   tp1Bps: 7000, tp1PartBps: 3000, tpBps: 11000, slBps: 2200,
-  trailArmBps: 6000, trailBps: 2800, maxHold: 140,
+  trailArmBps: 4000, trailBps: 1200, maxHold: 140,
   probeAfterSlots: 9000, probeTarget: 28,
 };
 
